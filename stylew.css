@@ -1,0 +1,71 @@
+body {
+	background-color : black ;
+}
+.mainHeader {
+	color : beige;
+	display : grid;
+	grid-template-columns:1fr 5fr;
+	background-color :#101010;
+	height : 40px;
+	width : auto;
+	align-items: center;
+	justify-items : right;
+}
+
+.nav a{
+	color : gray;
+	text-decoration: none;
+	margin: 0 10px;
+}
+
+.about {
+	display : grid;
+	color : NavajoWhite;
+	background-color :#101010;
+	height : 300px;
+	width : auto;
+	align-items: center;
+	justify-items : center;
+	font-size : 30px;
+	font-family: "Courier New", Courier, monospace;
+}
+
+.skills {
+	display: grid;
+	grid-template-columns:1fr 1fr 1fr 1fr;
+	gap: 20px;
+	padding: 20px;
+}
+
+.card {
+  background: #1e1e1e;
+  color: white;
+  height: 160px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.projects {
+	color : LightGoldenRodYellow;
+	display : grid;
+	grid-template-columns:1fr 1fr;
+	align-items: center;
+	justify-items: center;
+}
+
+.p a{
+	color : white;
+	text-decoration: none;
+}
+
+.contact {
+	color : white;
+	text-align : right;
+}
+
+footer {
+	color : white;
+}
